@@ -76,4 +76,4 @@ _only non-system fields are listed_
 | content     | String        |         |
 | headerImage | Asset         |         |
 | tags        | String (List) |         |
-| author      | CKReference   |         |
+| scholar     | CKReference   |         |
