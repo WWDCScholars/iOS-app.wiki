@@ -66,3 +66,14 @@ _only non-system fields are listed_
 |------------|------------|---------|
 | filter     | String     |         |
 | type       | String     |         |
+
+## BlogPost
+*System field indexes: createdAt (Sortable), recordName (Queryable)*
+
+| Field Name  | Field Type    | Indexes |
+|-------------|---------------|---------|
+| title       | String        |         |
+| content     | String        |         |
+| headerImage | Asset         |         |
+| tags        | String (List) |         |
+| author      | CKReference   |         |
