@@ -6,19 +6,20 @@ _only non-system fields are listed_
 | scholar    | Reference  | Queryable |
 
 ## Scholar
-| Field Name    | Field Type       | Indexes   |
-|---------------|------------------|-----------|
-| firstName     | String           | Sortable  |
-| lastName      | String           |           |
-| birthday      | Date/Time        |           |
-| gender        | String           |           |
-| email         | String           | Queryable |
-| location      | Location         |           |
-| shortBio      | String           |           |
-| socialMedia   | Reference        |           |
-| wwdcYearInfos | Reference (List) |           |
-| wwdcYears     | Reference (List) | Queryable |
-| status        | String           | Queryable |
+| Field Name     | Field Type       | Indexes   |
+|----------------|------------------|-----------|
+| firstName      | String           | Sortable  |
+| lastName       | String           |           |
+| gender         | String           |           |
+| birthday       | Date/Time        |           |
+| location       | Location         |           |
+| email          | String           | Queryable |
+| shortBio       | String           |           |
+| profilePicture | Asset            |           |
+| socialMedia    | Reference        |           |
+| wwdcYearInfos  | Reference (List) |           |
+| wwdcYears      | Reference (List) | Queryable |
+| status         | String           | Queryable |
 
 ## ScholarSocialMedia
 | Field Name | Field Type | Indexes |
@@ -41,17 +42,17 @@ _only non-system fields are listed_
 ## WWDCYearInfo
 | Field Name             | Field Type   | Indexes   |
 |------------------------|--------------|-----------|
-| acceptanceEmail        | Asset        |           |
-| appliedAs              | String       |           |
-| appStoreSubmissionLink | String       |           |
-| appType                | String       |           |
-| githubAppLink          | String       |           |
-| profilePicture         | Asset        |           |
-| profilePicture_small   | Asset        |           |
 | scholar                | Reference    |           |
-| screenshots            | Asset (List) |           |
-| videoLink              | String       |           |
 | year                   | Reference    | Queryable |
+| appliedAs              | String       |           |
+| acceptanceEmail        | Asset        |           |
+| appType                | String       |           |
+| screenshots            | Asset (List) |           |
+| appStoreSubmissionLink | String       |           |
+| githubAppLink          | String       |           |
+| videoLink              | String       |           |
+| status                 | String       | Queryable |
+| approvedOn             | Date/Time    |           |
 
 ## ActivityQueryItem
 | Field Name  | Field Type | Indexes |
