@@ -1,5 +1,3 @@
-# CloudKit Types
-
 _only non-system fields are listed_
 
 ## Users
