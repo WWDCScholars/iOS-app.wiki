@@ -19,7 +19,6 @@ _only non-system fields are listed_
 | socialMedia    | Reference        |           |
 | wwdcYearInfos  | Reference (List) |           |
 | wwdcYears      | Reference (List) | Queryable |
-| status         | String           | Queryable |
 
 ## ScholarSocialMedia
 | Field Name | Field Type | Indexes |
