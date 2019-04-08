@@ -1,9 +1,10 @@
 _only non-system fields are listed_
 
 ## Users
-| Field Name | Field Type | Indexes   |
-|------------|------------|-----------|
-| scholar    | Reference  | Queryable |
+| Field Name   | Field Type | Indexes   |
+|--------------|------------|-----------|
+| _recordName_ | _String_   | Queryable |
+| scholar      | Reference  | Queryable |
 
 ## Scholar
 | Field Name     | Field Type       | Indexes   |
